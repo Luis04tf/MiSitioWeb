@@ -1,0 +1,146 @@
+body {
+    font-family: 'Times New Roman', Times, serif;
+    margin: 0;
+    padding: 0;
+    background-color: #bbeef5;
+    }
+    header {
+    background-color: #b8cea3;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    }
+    nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    }
+    nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    } 
+    nav a:hover {
+    text-decoration: underline;
+    }
+    
+    main {
+    
+    width: 90%;
+    margin: auto;
+    padding: 20px;
+    }
+    .form-section, .contact-section {
+    background: white;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 30px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    
+    fieldset {
+    margin-bottom: 20px;
+    border: 2px solid #003366;
+    border-radius: 10px;
+    padding: 15px;
+    }
+    legend {
+    font-weight: bold;
+    color: #003366;
+    }
+    .grupo-input {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+    }
+    input, select {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #aaa;
+    }
+    
+    .btn-enviar, .btn-reset {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-right: 10px;
+    transition: 0.3s;
+    }
+    .btn-enviar {
+    background-color: #0066cc;
+    color: white;
+    }
+    .btn-enviar:hover {
+    background-color: #004c99;
+    }
+    .btn-reset {
+    background-color: #bbbbbb;
+    }
+    
+    .btn-reset:hover {
+    background-color: #999999;
+    }
+    footer {
+    background-color: #003366;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+    }
+    div{
+    display: grid;
+    grid-template-columns: repeat( 2, 1fr);
+    gap: 8px;
+    padding: 20px;
+    }
+    
+    div.caja{
+    background: #003366;
+    color: rgba(222, 202, 202, 0.16);
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    }
+    
+    div .caja{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background: #003366;
+    padding: 20px;
+    }
+    
+    .caja{
+    background: #003366;
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 100px;
+    text-align: center;
+    }
+    
+    div button{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background: #003366;
+    padding: 20px;
+    }
+    
+    div button{
+    background: #003366;
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 100px;
+    text-align: center;
+    }
+
+    .img-container{
+        display: block;
+        margin: center ;
+
+    }
